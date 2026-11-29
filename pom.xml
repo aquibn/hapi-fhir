@@ -1232,7 +1232,7 @@
 		<maven_wagon_version>3.4.3</maven_wagon_version>
 		<mssql_jdbc_version>13.4.0.jre11</mssql_jdbc_version>
 		<naming_java_version>0.8</naming_java_version>
-		<oracle_driver_version>23.6.0.24.10</oracle_driver_version>
+		<oracle_driver_version>23.26.4.0.0</oracle_driver_version>
 		<owasp_java_html_sanitizer_version>20260102.1</owasp_java_html_sanitizer_version>
 		<ph_collection_version>11.1.2</ph_collection_version>
 		<plexus_utils_version>3.1.0</plexus_utils_version>

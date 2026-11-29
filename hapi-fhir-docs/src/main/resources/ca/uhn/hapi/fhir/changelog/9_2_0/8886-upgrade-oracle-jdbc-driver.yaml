@@ -1,0 +1,4 @@
+---
+type: security
+issue: 8886
+title: "Upgraded the Oracle JDBC driver from 23.6.0.24.10 to 23.26.4.0.0 to address CVE-2025-50070."
